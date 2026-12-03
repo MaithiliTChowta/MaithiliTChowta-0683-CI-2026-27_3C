@@ -1,0 +1,112 @@
+Milestone-2 : Exploratory Data Analysis (EDA) and Feature Engineering
+Problem Statement
+Select a real-world dataset based on your interests and perform Exploratory Data Analysis (EDA) and Feature Engineering to extract meaningful insights and transform raw data into useful features.
+You are encouraged to explore datasets from domains such as finance, healthcare, education, e-commerce, sports, transportation, social media, or any other domain of your choice. You may select your own dataset or use any of the dataset links shared by the instructor.
+The dataset should be in CSV format. Prefer datasets with a substantial number of records and multiple attributes, as larger and more diverse datasets provide better opportunities to explore data quality issues, discover patterns, and engineer meaningful features.
+Your objective is to understand the dataset, identify data quality issues, analyze patterns and relationships, create meaningful features, and communicate your findings through appropriate visualizations and observations.
+Objectives
+By completing this assignment, you should be able to:
+Load and inspect real-world datasets using Python and Pandas.
+Identify and handle missing values, duplicate records, inconsistent data types, and invalid values.
+Perform univariate, bivariate, and multivariate analysis.
+Identify patterns, trends, relationships, and outliers using appropriate statistical techniques and visualizations.
+Apply feature engineering techniques to create meaningful features from existing data.
+Validate the engineered features and explain their relevance to the dataset.
+Document the analysis, methodology, and insights in a reproducible manner.
+
+
+Tasks to Be Performed
+Task 1: Dataset Selection and Understanding
+Select a CSV dataset based on your interest or choose one from the dataset links shared by the instructor.
+Provide the dataset source and a brief description of the problem or domain it represents.
+Explain the purpose of the dataset and the meaning of its important attributes.
+Load the dataset using Pandas and inspect its dimensions, column names, data types, and sample records.
+Report the number of rows and columns and the dataset's memory usage.
+Task 2: Data Quality Assessment and Cleaning
+Identify missing or null values and analyze their distribution.
+Check for duplicate records and investigate their impact.
+Identify incorrect data types, inconsistent categorical values, and invalid records.
+Detect potential outliers using suitable statistical or visualization techniques.
+Apply appropriate data-cleaning methods and justify your decisions.
+Verify the dataset after cleaning and document the changes made.
+Task 3: Exploratory Data Analysis (EDA)
+Perform a comprehensive exploratory analysis of the selected dataset.
+Generate descriptive statistics for relevant numerical and categorical columns.
+Perform univariate analysis to understand individual variable distributions.
+Perform bivariate and multivariate analysis to explore relationships between variables.
+Use suitable visualizations, such as histograms, box plots, bar charts, scatter plots, heatmaps, or other relevant plots.
+Investigate significant patterns, trends, anomalies, and relationships.
+Document at least 10 meaningful observations or insights supported by your analysis and visualizations.
+Task 4: Feature Engineering
+Create meaningful new features from the existing dataset using suitable techniques.
+Depending on the dataset, your work may include:
+Date and time features: Extract year, month, weekday, hour, duration, or other relevant time-based attributes.
+Mathematical features: Calculate ratios, differences, totals, percentages, or other derived numerical variables.
+Categorical features: Group values into meaningful categories, standardize categories, or apply appropriate encoding techniques.
+Aggregation features: Calculate group-level statistics such as averages, totals, counts, or frequencies.
+Binning: Convert continuous variables into meaningful ranges or categories.
+Domain-specific features: Create features that represent useful business, financial, behavioral, operational, or other domain-related information.
+Requirements:
+Create at least 10 meaningful engineered features, where the selected dataset supports them.
+Explain the logic behind each feature and why it may be useful.
+Validate the resulting values, data types, and missing values.
+Avoid creating redundant or meaningless features merely to meet the required count.
+Ensure that engineered features do not introduce data leakage when they are intended for predictive applications.
+Task 5: Final Analysis and Documentation
+Summarize the key findings obtained from EDA.
+Explain how feature engineering improved the usefulness of the dataset.
+Report the original and final dataset dimensions, along with relevant changes made during cleaning and transformation.
+Document any assumptions, limitations, and challenges encountered.
+Save the cleaned or transformed dataset as a CSV file, where appropriate.
+Provide a clear conclusion explaining the most important insights and the value of the engineered features.
+Links for the datasets(You can use your own datasets as well):
+https://catalog.data.gov/dataset/2019-yellow-taxi-trip-data?utm_source=chatgpt.com
+https://huggingface.co/datasets/attik/Online-Retail-II-UCI/blob/main/online_retail_II.csv
+https://s3.amazonaws.com/tripdata/index.html
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce?utm_source=chatgpt.com
+https://www.kaggle.com/competitions/ieee-fraud-detection/data?utm_source=chatgpt.com&select=train_transaction.csv
+https://www.kaggle.com/datasets/ealaxi/paysim1?utm_source=chatgpt.com
+https://www.kaggle.com/datasets/kartik2112/fraud-detection?utm_source=chatgpt.com
+https://raw.githubusercontent.com/krishnaik06/playstore-Dataset/main/googleplaystore.csv
+
+
+Expected Deliverables
+Your GitHub repository must contain:
+Python notebook (.ipynb) or Python script (.py): Complete, organized, and reproducible code for data loading, cleaning, EDA, visualization, and feature engineering.
+CSV dataset: The original dataset used for the assignment.
+README.md: An overview of the project, dataset source, objectives, methodology, key findings, engineered features, and instructions to run the code.
+Processed dataset (if applicable): A CSV file containing the cleaned data and engineered features.
+Ensure that your notebook or script includes appropriate comments, meaningful variable names, clear section headings, and explanations of important decisions.
+Submission Guidelines
+Individual Assignment: This is an individual assignment, not a group activity. Each student must complete and submit their own work.
+Create a GitHub Repository: Upload the following to your repository:
+Python notebook (.ipynb) or Python script (.py) containing your work.
+The CSV dataset used for the analysis.
+A README.md file containing the project overview.
+GitHub Repository Naming Convention: Your repository name must follow this exact format:
+USN_SECTION
+Example: 4SF35CI223_3C
+Repository Visibility: Your GitHub repository must be public (open and accessible) so that your submission can be evaluated.
+File Accessibility: Ensure that all required files are uploaded and accessible in your repository.
+Dataset Size: If the CSV file exceeds GitHub's file-size limits, do not omit the dataset or upload an inaccessible file. Contact the instructor for an approved alternative submission method.
+Important
+Failure to follow the submission guidelines will result in 0 marks.
+This includes, but is not limited to:
+Incorrect GitHub repository naming convention.
+Private or inaccessible repository.
+Missing Python notebook or script.
+Missing original CSV dataset.
+Missing README file.
+Required files that cannot be accessed or evaluated.
+Ensure that your repository is complete, publicly accessible, and submitted according to the specified guidelines.
+Evaluation Criteria
+Your submission will be evaluated based on:
+Dataset selection and understanding.
+Data quality assessment and cleaning.
+Depth and correctness of EDA.
+Quality and relevance of visualizations.
+Meaningfulness and correctness of engineered features.
+Quality of insights and conclusions.
+Code quality, documentation, and reproducibility.
+Compliance with the submission guidelines.
+
