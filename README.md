@@ -129,6 +129,4 @@ MaithiliTChowta-0683-CI-2026-27_3C/
 └── README.md
 ```
 
-## 8. How to Run the Project
 
-1. Clone or
