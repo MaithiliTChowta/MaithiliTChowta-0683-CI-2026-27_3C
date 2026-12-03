@@ -121,9 +121,7 @@ The analysis helps understand:
 The exact numerical findings are available in the Jupyter Notebook.
 
 ## 7. Repository Structure
-
-```text
-USN_SECTION/
+MaithiliTChowta-0683-CI-2026-27_3C/
 │
 ├── EDA_Feature_Engineering.ipynb
 ├── googleplaystore.csv
